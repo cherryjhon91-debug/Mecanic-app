@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Gold Mechanic Works | Workshop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="loginScreen" class="login-screen" hidden>
+  <div class="login-card">
+    <div class="brandmark">BG</div>
+    <h1>Workshop sign in</h1>
+    <p>Black Gold Mechanic Works</p>
+    <form id="loginForm">
+      <label for="loginUser">Username</label>
+      <input id="loginUser" autocomplete="username" autocapitalize="none" required>
+      <label for="loginPass">Password</label>
+      <input id="loginPass" type="password" autocomplete="current-password" required>
+      <button class="primary" type="submit">Sign in</button>
+      <div id="loginError" class="login-error" role="alert"></div>
+    </form>
+    <small>Customer? <a href="/portal">Open the customer portal</a></small>
+  </div>
+</div>
+<div class="app" id="appShell" hidden>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brandmark">BG</div><div><b>Black Gold</b><small>Mechanic Works</small></div></div>
+    <nav id="nav" aria-label="Main"></nav>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="outline menu-button" data-do="menu" aria-controls="sidebar" aria-expanded="false">Menu</button>
+      <h1 id="pageTitle">Dashboard</h1>
+      <div class="user-chip"><span id="signedUser"></span><button class="outline" data-do="password">Password</button><button class="outline" data-do="logout">Sign out</button></div>
+    </header>
+    <div id="banner"></div>
+    <section id="content" aria-live="polite"></section>
+  </main>
+</div>
+<div id="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>

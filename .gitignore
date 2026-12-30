@@ -1,0 +1,11 @@
+node_modules/
+# Private: customer data, photos, backups and passwords
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+uploads/
+backups/
+starter-passwords.json
+.env*
+*.tmp

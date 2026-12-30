@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer portal | Black Gold Mechanic Works</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="login-screen">
+  <section class="login-card wide">
+    <div class="brandmark">BG</div>
+    <h1>Your vehicle at Black Gold</h1>
+    <div id="signIn" hidden>
+      <p>See your repair, approve an estimate and open your invoices.</p>
+      <form id="form">
+        <label for="phone">Mobile number</label>
+        <input id="phone" type="tel" autocomplete="tel" required>
+        <label for="code">6-digit code from the workshop</label>
+        <input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required>
+        <button class="primary">Sign in</button>
+        <div id="error" class="login-error" role="alert"></div>
+      </form>
+      <p>No code? Ask the workshop and we’ll send you one.</p>
+    </div>
+    <div id="data" hidden></div>
+    <p><a href="/website">Back to the website</a></p>
+  </section>
+</main>
+<script src="/portal.js"></script>
+</body>
+</html>

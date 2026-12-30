@@ -1,0 +1,16 @@
+{
+  "name": "black-gold-mechanic-works-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Garage management CRM for Black Gold Mechanic Works",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  }
+}

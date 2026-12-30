@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Gold Mechanic Works | Car and bike service, repairs and washing</title>
+<meta name="description" content="Car and bike servicing, mechanical repairs and washing at Black Gold Mechanic Works. See our rates, book online and follow your repair.">
+<meta name="theme-color" content="#0d0702">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2C16 2 5 14 5 20a11 11 0 0 0 22 0C27 14 16 2 16 2Z' fill='%23e9a315'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<meta property="og:title" content="Black Gold Mechanic Works">
+<meta property="og:description" content="Car and bike servicing, repairs and washing. See rates and book online.">
+<link rel="preload" as="image" href="/media/hero.jpg">
+<link rel="stylesheet" href="/website.css">
+<script defer src="/site-config.js"></script>
+<script defer src="/website.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head dark">
+  <a class="wordmark" href="/website">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2C16 2 5 14 5 20a11 11 0 0 0 22 0C27 14 16 2 16 2Z"/></svg>
+    <span>Black Gold <span class="wordmark-rest">Mechanic Works</span></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#rates">Rates</a>
+    <a href="#symptoms">Common problems</a>
+    <a href="#process">How it works</a>
+    <a href="/portal">Track your vehicle</a>
+  </nav>
+  <a class="btn btn-ink" href="#book">Book a service</a>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <video class="film" muted loop playsinline autoplay preload="auto" poster="/media/hero.jpg" aria-hidden="true" tabindex="-1">
+      <source src="/media/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero-copy">
+      <h1>Two thousand turns a minute. We look after every one.</h1>
+      <p>Servicing, repairs and washing for cars and bikes, with the price agreed before we start.</p>
+      <div class="actions"><a class="btn btn-ink" href="#book">Book a service</a><a class="btn btn-line" href="#rates">See rates</a></div>
+    </div>
+  </section>
+
+  <section class="checks" id="checks" aria-label="What we check">
+    <div class="stage">
+      <div class="slide">
+        <img class="film" src="/media/underneath.webp" alt="Mechanic in blue overalls working on the front wheel of a raised car" loading="lazy" decoding="async">
+        <div class="part"><h2>Underneath</h2><p>Steering, suspension, exhaust and leaks. A lot of what fails starts where you can’t see it.</p></div>
+      </div>
+      <div class="slide">
+        <img class="film" src="/media/brakes.webp" alt="Gloved hand fitting brake pads beside a bare brake disc" loading="lazy" decoding="async">
+        <div class="part"><h2>Brakes</h2><p>Pads, discs and fluid. If they squeal, book a check. If they grind, stop driving and call us.</p></div>
+      </div>
+      <div class="slide">
+        <video class="film" muted loop playsinline preload="none" poster="/media/engine.jpg" src="/media/engine.mp4" aria-hidden="true" tabindex="-1"></video>
+        <div class="part"><h2>Engine</h2><p>Belts, hoses, filters, coolant and spark plugs, checked before one of them leaves you at the roadside.</p></div>
+      </div>
+      <div class="slide">
+        <video class="film" muted loop playsinline preload="none" poster="/media/oil.jpg" src="/media/oil.mp4" aria-hidden="true" tabindex="-1"></video>
+        <div class="part"><h2>Oil</h2><p>It goes in gold and comes out black. Changing it on time is one of the cheapest ways to protect an engine.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="oil" id="oil">
+    <h2>How old is your oil?</h2>
+    <div class="pool-inner">
+    <div class="gauge">
+      <label for="km">Kilometres since your last oil change</label>
+      <output id="kmOut" for="km">1,000 km</output>
+      <input id="km" type="range" min="0" max="15000" step="500" value="1000">
+      <div class="ticks" aria-hidden="true"><span>0</span><span>5,000</span><span>10,000</span><span>15,000</span></div>
+    </div>
+    <div class="verdict">
+      <div aria-live="polite">
+        <h3 id="verdictTitle">Fresh</h3>
+        <p id="verdictText">The oil is still clear and gold. Nothing to do yet.</p>
+      </div>
+      <a class="btn btn-pool" href="#book" data-service="Engine oil change">Book an oil change</a>
+      <p class="fine">A general guide. Your owner’s manual has the right interval for your vehicle.</p>
+    </div>
+    </div>
+  </section>
+
+  <section class="works" id="services">
+    <h2>What we do</h2>
+    <article class="work">
+      <img class="film" src="/media/service.webp" alt="Two men inspecting a car raised on a workshop lift with its bonnet open" loading="lazy" decoding="async">
+      <div><h3>Car servicing and repairs</h3><p>Oil and filters, tuning, clutch, cooling, electrical faults and engine diagnosis. We find the cause first, then replace what’s worn.</p><a href="#book" data-service="General service">Book a general service</a></div>
+    </article>
+    <article class="work">
+      <video class="film" muted loop playsinline preload="none" poster="/media/bike.jpg" src="/media/bike.mp4" aria-hidden="true" tabindex="-1"></video>
+      <div><h3>Bike servicing and repairs</h3><p>Engine oil, chain, brakes, cables and tuning, for daily commuters and bigger bikes.</p><a href="#book" data-service="Other" data-note="Bike service.">Book a bike service</a></div>
+    </article>
+    <article class="work">
+      <img class="film" src="/media/disc.webp" alt="Drilled brake disc on a car hub with the wheel removed" loading="lazy" decoding="async">
+      <div><h3>Brakes, steering and suspension</h3><p>Pads, discs, brake fluid, wheel alignment and worn suspension parts: everything that helps you stop and hold a straight line.</p><a href="#book" data-service="Brake service">Book a brake service</a></div>
+    </article>
+    <article class="work">
+      <img class="film" src="/media/wash.webp" alt="Hand brushing thick foam along the roof edge of a black car" loading="lazy" decoding="async">
+      <div><h3>Washing and detailing</h3><p>Foam wash, interior deep cleaning and polish, for cars and bikes. Add one to any service and collect your vehicle clean.</p><a href="#book" data-service="Foam wash">Book a wash</a></div>
+    </article>
+  </section>
+
+  <section class="rates" id="rates">
+    <div class="intro">
+      <h2>Rates, before you ask</h2>
+      <p>These are our standard rates. Parts and GST are added to your estimate. Choose a job to start a booking.</p>
+    </div>
+    <div class="rate-groups" id="rateGroups"><p>Loading rates…</p></div>
+  </section>
+
+  <section class="symptoms" id="symptoms">
+    <div class="intro">
+      <h2>What is your vehicle doing?</h2>
+      <p>You don’t need to know the fault. Tell us what you notice and we’ll trace it.</p>
+    </div>
+    <div class="symptom-list">
+      <details name="symptom" open><summary>It squeals or grinds when I brake</summary><div><p>A squeal often means the brake pads are nearly finished. Grinding can mean metal on metal, so avoid driving until it’s checked.</p><a href="#book" data-service="Brake service" data-note="It squeals or grinds when I brake.">Book a brake check</a></div></details>
+      <details name="symptom"><summary>It’s slow to start, or won’t start</summary><div><p>Usually the battery, its terminals, the starter or the charging system. We test each one before replacing anything.</p><a href="#book" data-service="Other" data-note="It is slow to start or won’t start.">Book a starting check</a></div></details>
+      <details name="symptom"><summary>The AC blows warm air</summary><div><p>Low refrigerant is common, and it normally means there’s a leak to find. A blocked condenser or weak compressor can feel the same.</p><a href="#book" data-service="AC service" data-note="The AC blows warm air.">Book an AC check</a></div></details>
+      <details name="symptom"><summary>It pulls to one side</summary><div><p>Check the tyre pressures first. If they’re even, wheel alignment, a worn suspension part or a sticking brake is likely.</p><a href="#book" data-service="Wheel alignment" data-note="It pulls to one side.">Book an alignment check</a></div></details>
+      <details name="symptom"><summary>The engine revs but the speed doesn’t pick up</summary><div><p>In a manual vehicle this points to a slipping clutch. It gets worse with heavy traffic and hill driving.</p><a href="#book" data-service="Clutch work" data-note="The engine revs but the speed doesn’t pick up.">Book a clutch check</a></div></details>
+      <details name="symptom"><summary>A warning light came on</summary><div><p>If it’s red, or the engine is running hot, stop safely and switch off. A steady amber light can usually wait for a booking.</p><a href="#book" data-service="Other" data-note="A warning light came on.">Book a diagnosis</a></div></details>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="intro">
+      <h2>You approve the work before we start it</h2>
+      <p>Every vehicle gets its own job card, from the moment it arrives to the moment you collect it.</p>
+    </div>
+    <ol>
+      <li><h3>Check in</h3><p>We record the odometer, the fuel level and what you’ve noticed.</p></li>
+      <li><h3>Inspect</h3><p>A mechanic finds the cause and notes what needs doing now and what can wait.</p></li>
+      <li><h3>Estimate</h3><p>You see labour and parts listed separately, and decide what goes ahead.</p></li>
+      <li><h3>Repair</h3><p>We do the approved work, then check it before calling it finished.</p></li>
+      <li><h3>Collect</h3><p>You get an itemised invoice, and your service history stays on record.</p></li>
+    </ol>
+    <p class="track">Already with us? <a href="/portal">Track your vehicle</a> with your registered mobile number.</p>
+  </section>
+
+  <section class="book" id="book">
+    <div class="intro">
+      <h2>Book a service</h2>
+      <p>Send us the details and we’ll call you to confirm a time.</p>
+      <dl id="contact" hidden></dl>
+    </div>
+    <div>
+      <form id="bookingForm" novalidate>
+        <div class="f"><label for="name">Your name</label><input id="name" name="customer_name" autocomplete="name" maxlength="100" required></div>
+        <div class="f"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="16" required></div>
+        <div class="f"><label for="model">Vehicle make and model</label><input id="model" name="vehicle_model" maxlength="80"></div>
+        <div class="f"><label for="reg">Registration number <span>(optional)</span></label><input id="reg" name="vehicle_number" maxlength="20" autocapitalize="characters"></div>
+        <div class="f wide"><label for="service">Service</label><select id="service" name="service_type"><option value="Other">Not sure, or something else</option></select></div>
+        <div class="f"><label for="date">Preferred date</label><input id="date" name="preferred_date" type="date"></div>
+        <div class="f"><label for="time">Preferred time</label><select id="time" name="preferred_time"><option value="">Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+        <div class="f wide"><label for="notes">What have you noticed? <span>(optional)</span></label><textarea id="notes" name="notes" rows="4" maxlength="1000"></textarea></div>
+        <p class="form-error wide" id="formError" role="alert"></p>
+        <button class="btn btn-ink" type="submit">Request booking</button>
+      </form>
+      <div class="done" id="done" tabindex="-1" hidden>
+        <h3>Booking requested</h3>
+        <p>Your reference is <strong id="ref"></strong>. We’ll call you on <span id="doneTel"></span> to confirm a time.</p>
+        <button class="btn btn-ink" type="button" id="again">Book another vehicle</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<button class="motion" id="motion" type="button" aria-pressed="false">Pause motion</button>
+
+<footer>
+  <p>© <span id="year"></span> Black Gold Mechanic Works</p>
+  <p><a href="/portal">Track your vehicle</a> <a href="/">Staff sign in</a></p>
+</footer>
+</body>
+</html>
